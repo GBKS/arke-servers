@@ -50,3 +50,7 @@
 {"t":1796090423,"id":"second-signet","ok":true,"ms":512}
 {"t":1796090423,"id":"coinos","ok":true,"ms":304}
 {"t":1796090423,"id":"zappin","ok":true,"ms":524}
+{"t":1796091037,"id":"second","ok":true,"ms":518}
+{"t":1796091037,"id":"second-signet","ok":true,"ms":550}
+{"t":1796091037,"id":"coinos","ok":true,"ms":209}
+{"t":1796091037,"id":"zappin","ok":true,"ms":657}
