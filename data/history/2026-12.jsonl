@@ -2134,3 +2134,7 @@
 {"t":1796401239,"id":"second-signet","ok":true,"ms":536}
 {"t":1796401239,"id":"coinos","ok":false,"e":"HTTP 530"}
 {"t":1796401239,"id":"zappin","ok":true,"ms":642}
+{"t":1796401835,"id":"second","ok":true,"ms":504}
+{"t":1796401835,"id":"second-signet","ok":true,"ms":530}
+{"t":1796401835,"id":"coinos","ok":false,"e":"HTTP 530"}
+{"t":1796401835,"id":"zappin","ok":true,"ms":663}
