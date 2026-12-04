@@ -1806,3 +1806,7 @@
 {"t":1796352629,"id":"second-signet","ok":true,"ms":850}
 {"t":1796352629,"id":"coinos","ok":true,"ms":260}
 {"t":1796352629,"id":"zappin","ok":true,"ms":575}
+{"t":1796353230,"id":"second","ok":true,"ms":526}
+{"t":1796353230,"id":"second-signet","ok":true,"ms":553}
+{"t":1796353230,"id":"coinos","ok":true,"ms":248}
+{"t":1796353230,"id":"zappin","ok":true,"ms":564}
