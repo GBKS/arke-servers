@@ -1970,3 +1970,7 @@
 {"t":1796376633,"id":"second-signet","ok":true,"ms":413}
 {"t":1796376633,"id":"coinos","ok":true,"ms":406}
 {"t":1796376633,"id":"zappin","ok":true,"ms":495}
+{"t":1796377235,"id":"second","ok":true,"ms":538}
+{"t":1796377235,"id":"second-signet","ok":true,"ms":559}
+{"t":1796377235,"id":"coinos","ok":true,"ms":214}
+{"t":1796377235,"id":"zappin","ok":true,"ms":689}
