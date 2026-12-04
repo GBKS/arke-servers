@@ -2070,3 +2070,7 @@
 {"t":1796391624,"id":"second-signet","ok":true,"ms":452}
 {"t":1796391624,"id":"coinos","ok":true,"ms":406}
 {"t":1796391624,"id":"zappin","ok":true,"ms":546}
+{"t":1796392232,"id":"second","ok":true,"ms":348}
+{"t":1796392232,"id":"second-signet","ok":true,"ms":352}
+{"t":1796392232,"id":"coinos","ok":true,"ms":341}
+{"t":1796392232,"id":"zappin","ok":true,"ms":436}
