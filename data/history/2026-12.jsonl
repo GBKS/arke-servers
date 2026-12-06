@@ -2970,3 +2970,7 @@
 {"t":1796523632,"id":"second-signet","ok":true,"ms":562}
 {"t":1796523632,"id":"coinos","ok":true,"ms":195}
 {"t":1796523632,"id":"zappin","ok":true,"ms":658}
+{"t":1796524220,"id":"second","ok":true,"ms":411}
+{"t":1796524220,"id":"second-signet","ok":true,"ms":399}
+{"t":1796524220,"id":"coinos","ok":true,"ms":264}
+{"t":1796524220,"id":"zappin","ok":true,"ms":497}
