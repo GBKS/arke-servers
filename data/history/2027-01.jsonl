@@ -150,3 +150,7 @@
 {"t":1798783226,"id":"second-signet","ok":true,"ms":366}
 {"t":1798783226,"id":"coinos","ok":true,"ms":420}
 {"t":1798783226,"id":"zappin","ok":true,"ms":436}
+{"t":1798783825,"id":"second","ok":true,"ms":452}
+{"t":1798783825,"id":"second-signet","ok":true,"ms":465}
+{"t":1798783825,"id":"coinos","ok":true,"ms":459}
+{"t":1798783825,"id":"zappin","ok":true,"ms":559}
