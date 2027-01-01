@@ -66,3 +66,7 @@
 {"t":1798770632,"id":"second-signet","ok":true,"ms":400}
 {"t":1798770632,"id":"coinos","ok":true,"ms":376}
 {"t":1798770632,"id":"zappin","ok":true,"ms":439}
+{"t":1798771229,"id":"second","ok":true,"ms":556}
+{"t":1798771229,"id":"second-signet","ok":true,"ms":593}
+{"t":1798771229,"id":"coinos","ok":true,"ms":250}
+{"t":1798771229,"id":"zappin","ok":true,"ms":709}
