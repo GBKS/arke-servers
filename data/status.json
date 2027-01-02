@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T05:10:22.000Z",
+  "generatedAt": "2027-01-02T05:20:29.000Z",
   "checkIntervalSecs": 600,
   "servers": [
     {
@@ -8,25 +8,25 @@
       "name": "Second",
       "host": "ark.second.tech",
       "state": "online",
-      "lastCheckedAt": "2027-01-02T05:10:20.000Z",
-      "lastOnlineAt": "2027-01-02T05:10:20.000Z",
-      "latencyMs": 429,
+      "lastCheckedAt": "2027-01-02T05:20:28.000Z",
+      "lastOnlineAt": "2027-01-02T05:20:28.000Z",
+      "latencyMs": 512,
       "error": null,
       "uptime": {
         "h24": {
           "pct": 100,
           "checks": 149,
-          "since": "2027-01-01T05:10:33.000Z"
+          "since": "2027-01-01T05:20:31.000Z"
         },
         "d7": {
           "pct": 100,
           "checks": 1031,
-          "since": "2026-12-26T05:10:24.000Z"
+          "since": "2026-12-26T05:20:34.000Z"
         },
         "d30": {
           "pct": 100,
           "checks": 4394,
-          "since": "2026-12-03T05:10:29.000Z"
+          "since": "2026-12-03T05:20:35.000Z"
         }
       },
       "daily": [
@@ -239,32 +239,32 @@
           }
         }
       },
-      "infoObservedAt": "2027-01-02T05:10:20.000Z"
+      "infoObservedAt": "2027-01-02T05:20:28.000Z"
     },
     {
       "id": "second-signet",
       "name": "Second (signet)",
       "host": "ark.signet.2nd.dev",
       "state": "online",
-      "lastCheckedAt": "2027-01-02T05:10:20.000Z",
-      "lastOnlineAt": "2027-01-02T05:10:20.000Z",
-      "latencyMs": 484,
+      "lastCheckedAt": "2027-01-02T05:20:28.000Z",
+      "lastOnlineAt": "2027-01-02T05:20:28.000Z",
+      "latencyMs": 507,
       "error": null,
       "uptime": {
         "h24": {
           "pct": 100,
           "checks": 149,
-          "since": "2027-01-01T05:10:33.000Z"
+          "since": "2027-01-01T05:20:31.000Z"
         },
         "d7": {
           "pct": 100,
           "checks": 1031,
-          "since": "2026-12-26T05:10:24.000Z"
+          "since": "2026-12-26T05:20:34.000Z"
         },
         "d30": {
           "pct": 99.93,
           "checks": 4394,
-          "since": "2026-12-03T05:10:29.000Z"
+          "since": "2026-12-03T05:20:35.000Z"
         }
       },
       "daily": [
@@ -400,7 +400,7 @@
         "psa": null,
         "tosLink": null,
         "roundIntervalSecs": 300,
-        "nextRoundAt": "2027-01-02T05:13:49.000Z",
+        "nextRoundAt": "2027-01-02T05:23:49.000Z",
         "vtxoLifetimeBlocks": 144,
         "vtxoExitDeltaBlocks": 12,
         "maxVtxoExitDepth": 100,
@@ -477,32 +477,32 @@
           }
         }
       },
-      "infoObservedAt": "2027-01-02T05:10:20.000Z"
+      "infoObservedAt": "2027-01-02T05:20:28.000Z"
     },
     {
       "id": "coinos",
       "name": "Coinos",
       "host": "ark.coinos.io",
       "state": "online",
-      "lastCheckedAt": "2027-01-02T05:10:20.000Z",
-      "lastOnlineAt": "2027-01-02T05:10:20.000Z",
-      "latencyMs": 454,
+      "lastCheckedAt": "2027-01-02T05:20:28.000Z",
+      "lastOnlineAt": "2027-01-02T05:20:28.000Z",
+      "latencyMs": 276,
       "error": null,
       "uptime": {
         "h24": {
           "pct": 77.18,
           "checks": 149,
-          "since": "2027-01-01T05:10:33.000Z"
+          "since": "2027-01-01T05:20:31.000Z"
         },
         "d7": {
           "pct": 96.31,
           "checks": 1031,
-          "since": "2026-12-26T05:10:24.000Z"
+          "since": "2026-12-26T05:20:34.000Z"
         },
         "d30": {
           "pct": 98.45,
           "checks": 4394,
-          "since": "2026-12-03T05:10:29.000Z"
+          "since": "2026-12-03T05:20:35.000Z"
         }
       },
       "daily": [
@@ -624,7 +624,7 @@
         },
         {
           "date": "2027-01-02",
-          "pct": 54.55
+          "pct": 55.88
         }
       ],
       "info": {
@@ -638,7 +638,7 @@
         "psa": null,
         "tosLink": null,
         "roundIntervalSecs": 120,
-        "nextRoundAt": "2027-01-02T05:10:50.000Z",
+        "nextRoundAt": "2027-01-02T05:20:50.000Z",
         "vtxoLifetimeBlocks": 8640,
         "vtxoExitDeltaBlocks": 144,
         "maxVtxoExitDepth": 100,
@@ -706,32 +706,32 @@
           }
         }
       },
-      "infoObservedAt": "2027-01-02T05:10:20.000Z"
+      "infoObservedAt": "2027-01-02T05:20:28.000Z"
     },
     {
       "id": "zappin",
       "name": "Zappin",
       "host": "ark.zappin.online",
       "state": "online",
-      "lastCheckedAt": "2027-01-02T05:10:20.000Z",
-      "lastOnlineAt": "2027-01-02T05:10:20.000Z",
-      "latencyMs": 584,
+      "lastCheckedAt": "2027-01-02T05:20:28.000Z",
+      "lastOnlineAt": "2027-01-02T05:20:28.000Z",
+      "latencyMs": 524,
       "error": null,
       "uptime": {
         "h24": {
           "pct": 100,
           "checks": 149,
-          "since": "2027-01-01T05:10:33.000Z"
+          "since": "2027-01-01T05:20:31.000Z"
         },
         "d7": {
           "pct": 100,
           "checks": 1031,
-          "since": "2026-12-26T05:10:24.000Z"
+          "since": "2026-12-26T05:20:34.000Z"
         },
         "d30": {
           "pct": 100,
           "checks": 4394,
-          "since": "2026-12-03T05:10:29.000Z"
+          "since": "2026-12-03T05:20:35.000Z"
         }
       },
       "daily": [
@@ -867,7 +867,7 @@
         "psa": null,
         "tosLink": null,
         "roundIntervalSecs": 600,
-        "nextRoundAt": "2027-01-02T05:19:43.000Z",
+        "nextRoundAt": "2027-01-02T05:29:43.000Z",
         "vtxoLifetimeBlocks": 1008,
         "vtxoExitDeltaBlocks": 144,
         "maxVtxoExitDepth": 100,
@@ -952,7 +952,7 @@
           }
         }
       },
-      "infoObservedAt": "2027-01-02T05:10:20.000Z"
+      "infoObservedAt": "2027-01-02T05:20:28.000Z"
     }
   ]
 }
